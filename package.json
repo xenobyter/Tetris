@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "description": "A simple Tetris clone using vue.js",
   "main": "index.js",
-  "dependencies": {},
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
   "devDependencies": {
     "eslint": "^7.5.0",
     "eslint-plugin-import": "^2.22.0",
@@ -11,11 +13,14 @@
     "eslint-plugin-promise": "^4.2.1",
     "eslint-plugin-standard": "^4.0.1",
     "eslint-plugin-vue": "^6.2.2",
-    "live-server": "^1.2.1"
+    "vite": "^8.4.0"
+  },
+  "overrides": {
+    "flatted": "3.4.2"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "serve": "node_modules/.bin/live-server"
+    "serve": "vite --host 127.0.0.1 --port 8080 --open"
   },
   "repository": {
     "type": "git",

@@ -4,9 +4,8 @@ This is an attempt to learn JavaScript and Vue.js while implementing a minimal T
 
 ## Setup
 
-This project doesn't need a setup for now. One can use `npm install` to
-*  install eslint for linting and
-*  install live- server
+Install Node.js 20.19+ (or 22.12+) and run `npm install` to install ESLint and
+Vite for local development.
  
 ## Test
 You can try Tetris by either
